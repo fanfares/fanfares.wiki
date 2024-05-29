@@ -3,6 +3,8 @@ This page is to document questions and knowledge regarding the relationship betw
 ## Podcasting Software/Tools
 
 - https://github.com/ZeusLN/echo - A Podcasting 2.0 web player that connects to your own node using Lightning Node Connect
+- https://podcastindex.org/podcast/1365851 - search and get data about a podcast
+- https://www.podhome.fm/docs/distribution - a tool to publish podcasts widely
 
 ## Nostr Podcasting Apps
 
